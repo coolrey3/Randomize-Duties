@@ -1,0 +1,28 @@
+# Composer dependencies
+/vendor/
+composer.phar
+
+# PHP CS Fixer cache
+.php-cs-fixer.cache
+
+# PHPUnit
+.phpunit.result.cache
+/coverage/
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+
+# Logs
+*.log
