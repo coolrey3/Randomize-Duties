@@ -1,0 +1,9 @@
+parameters:
+    level: 5
+    paths:
+        - index.php
+        - tasksdev.php
+        - footer.php
+    excludePaths:
+        - vendor
+    checkMissingIterableValueType: false
